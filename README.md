@@ -4,7 +4,7 @@ A backend REST API built using Spring Boot to manage students and their enrolled
 
 🌐 Live Deployment
 
-🔗 Live App Link: Click Here to Open Live API
+🔗 Live App Link: https://studentmanagement-c2n4.onrender.com
 
 (Note: Replace the URL above with your actual Render deployment link. Since it is hosted on Render's free tier, the first request might take around 50–60 seconds to wake up the server.)
 
